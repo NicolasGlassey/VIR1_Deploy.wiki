@@ -4,7 +4,7 @@
 This project was realized with Visual Studio Code, no particular extension is required.
 
 ### Library
-In this project we based our work on the [@aws-sdk/client-ec2](https://docs.aws.amazon.com/AWSJavaScriptSDK/v3/latest/clients/client-ec2/index.html#aws-sdkclient-ec2)
+In this project we based our work on the [@aws-sdk/client-ec2](https://docs.aws.amazon.com/AWSJavaScriptSDK/v3/latest/clients/client-ec2/index.html#aws-sdkclient-ec2) library.
 
 ## Historic
 
