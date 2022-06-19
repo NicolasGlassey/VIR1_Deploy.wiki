@@ -1,5 +1,3 @@
-# VIR1_Deploy wiki
-
 ## Introduction
 
 ## About
@@ -45,6 +43,7 @@ We initially relied on an earlier version of [EC2 Client (2016 version)](https:/
 The project was commented with [jsdoc](https://jsdoc.app/) standard.
 
 Execute this following command to generate the documentation from `/src` directory
+> This command will generate documentation at `src/documentation` directory.
 
 ```
 npm run doc
