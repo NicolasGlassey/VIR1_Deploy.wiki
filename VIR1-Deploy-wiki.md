@@ -16,7 +16,7 @@ The goal of this sprint was to achieve:
 
 ### Sprint 2
 The goal of this sprint was to achieve :
-- RouteTableHelper: Create, Delete, exists, Associate, Disassociate => Manage exception (not find, already exists)
+- RouteTableHelper: Create, Delete, Exists, Associate, Disassociate => Manage exception (not find, already exists)
 - SubnetHelper    : Create, Delete, => Manage exception (not find, already exists)
 
 ## Decisions
