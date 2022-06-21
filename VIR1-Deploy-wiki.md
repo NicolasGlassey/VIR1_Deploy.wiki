@@ -36,7 +36,7 @@ We initially relied on an earlier version of [EC2 Client (2016 version)](https:/
 ![class_diagram](https://github.com/CyrilGoldenschue/VIR1_Deploy/blob/develop/doc/class_digram.png)
 
 ## Sequence diagram
-[sequence_diagram](https://github.com/CyrilGoldenschue/VIR1_Deploy/blob/develop/doc/sequence_diagram.png)
+![sequence_diagram](https://github.com/CyrilGoldenschue/VIR1_Deploy/blob/develop/doc/sequence_diagram.png)
 
 ## Generate documentation
 
